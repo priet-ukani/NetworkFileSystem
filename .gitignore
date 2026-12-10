@@ -1,0 +1,15 @@
+/build/
+/bin/
+*.o
+*.d
+*.out
+a.out
+src/storage_server
+src/book.txt
+*.log
+*.pid
+core
+core.*
+.DS_Store
+.vscode/
+.idea/
